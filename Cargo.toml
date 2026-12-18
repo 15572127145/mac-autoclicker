@@ -1,0 +1,16 @@
+[package]
+name = "mac-autoclicker"
+version = "0.1.0"
+edition = "2024"
+description = "Tiny CLI autoclicker for macOS"
+license = "MIT"
+
+[[bin]]
+name = "autoclicker"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.6", features = ["derive"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+core-graphics = "0.25"
